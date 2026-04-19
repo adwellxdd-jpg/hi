@@ -1,0 +1,14 @@
+{
+  "name": "ff-request-bot",
+  "version": "1.0.0",
+  "description": "Discord FF request queue bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "uuid": "^9.0.0"
+  }
+}
